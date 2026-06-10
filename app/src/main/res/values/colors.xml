@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores primarios -->
+    <color name="colorPrimary">#1E40AF</color>
+    <color name="colorPrimaryDark">#1E3A8A</color>
+    <color name="colorPrimaryLight">#3B82F6</color>
+    <color name="colorAccent">#F59E0B</color>
+
+    <!-- Fondos -->
+    <color name="colorBackground">#F8FAFC</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+
+    <!-- Textos -->
+    <color name="colorTextPrimary">#1E293B</color>
+    <color name="colorTextSecondary">#64748B</color>
+    <color name="colorTextHint">#94A3B8</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- Prioridades -->
+    <color name="colorPriorityHigh">#EF4444</color>
+    <color name="colorPriorityMedium">#F59E0B</color>
+    <color name="colorPriorityLow">#22C55E</color>
+
+    <!-- Estados -->
+    <color name="colorStatusPending">#F59E0B</color>
+    <color name="colorStatusDone">#22C55E</color>
+
+    <!-- UI -->
+    <color name="colorDivider">#E2E8F0</color>
+    <color name="colorRipple">#1A1E40AF</color>
+    <color name="colorFab">#1E40AF</color>
+    <color name="colorFabIcon">#FFFFFF</color>
+    <color name="colorTaskDoneAlpha">#801E293B</color>
+    <color name="colorCheckboxDone">#22C55E</color>
+    <color name="colorShadow">#1A000000</color>
+</resources>

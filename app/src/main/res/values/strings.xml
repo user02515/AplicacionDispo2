@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">MisTareas</string>
+    <string name="app_version">Versión 1.0.0</string>
+
+    <!-- MainActivity -->
+    <string name="title_main">Mis Tareas</string>
+    <string name="fab_add_description">Agregar tarea</string>
+    <string name="menu_filter">Filtrar</string>
+    <string name="menu_filter_all">Todas</string>
+    <string name="menu_filter_pending">Pendientes</string>
+    <string name="menu_filter_done">Completadas</string>
+    <string name="empty_list">No hay tareas aún.\nToca + para agregar una.</string>
+
+    <!-- AddEditActivity -->
+    <string name="title_add_task">Nueva Tarea</string>
+    <string name="title_edit_task">Editar Tarea</string>
+    <string name="hint_title">Título de la tarea</string>
+    <string name="hint_description">Descripción (opcional)</string>
+    <string name="label_priority">Prioridad</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <!-- DetailActivity -->
+    <string name="title_detail">Detalle</string>
+    <string name="label_status">Estado</string>
+    <string name="label_created">Creado</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_done">Completada</string>
+    <string name="btn_mark_done">Marcar como completada</string>
+    <string name="btn_mark_pending">Marcar como pendiente</string>
+    <string name="btn_edit">Editar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="dialog_delete_title">Eliminar tarea</string>
+    <string name="dialog_delete_message">¿Seguro que deseas eliminar esta tarea?</string>
+    <string name="dialog_yes">Sí, eliminar</string>
+    <string name="dialog_no">Cancelar</string>
+
+    <!-- AboutActivity -->
+    <string name="title_about">Acerca de</string>
+    <string name="about_app_description">MisTareas es una aplicación simple y elegante para gestionar tus tareas diarias.</string>
+    <string name="about_developer">Desarrollado por AJ Dev</string>
+    <string name="about_version_label">Versión</string>
+    <string name="about_technologies">Tecnologías: Java · Android Studio · SQLite</string>
+
+    <!-- Prioridades -->
+    <string-array name="priorities">
+        <item>Alta</item>
+        <item>Media</item>
+        <item>Baja</item>
+    </string-array>
+
+    <!-- Mensajes -->
+    <string name="msg_task_saved">Tarea guardada correctamente</string>
+    <string name="msg_task_deleted">Tarea eliminada</string>
+    <string name="msg_task_updated">Tarea actualizada</string>
+    <string name="msg_title_required">El título es obligatorio</string>
+    <string name="msg_no_tasks">Sin tareas</string>
+</resources>

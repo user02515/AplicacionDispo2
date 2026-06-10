@@ -1,0 +1,78 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ajdev.todoapp'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId   "com.ajdev.todoapp"
+        minSdk          26         // Android 7.0 – cubre ~94% de dispositivos
+        targetSdk       34          // Android 14
+        versionCode     1           // 4.3: número interno de versión (incrementar en cada release)
+        versionName     "1.0.0"    // 4.3: versión pública visible en la Play Store
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    // ── 4.3 Preparación para publicación: configuración de release ───────────
+    signingConfigs {
+        release {
+            // En producción: configurar con keystore real
+            // storeFile     file("../keystore/mistareas.jks")
+            // storePassword System.getenv("KEYSTORE_PASSWORD")
+            // keyAlias      "mistareas"
+            // keyPassword   System.getenv("KEY_PASSWORD")
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"    // APK debug diferente al release
+            versionNameSuffix   "-debug"
+            debuggable true
+        }
+
+        release {
+            minifyEnabled   true                            // 4.3: ofuscar y reducir código
+            shrinkResources true                            // 4.3: eliminar recursos no usados
+            proguardFiles getDefaultProguardFile(
+                'proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // signingConfig signingConfigs.release        // activar con keystore real
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // 4.3: configuración de empaquetado
+    packagingOptions {
+        resources {
+            excludes += '/META-INF/{AL2.0,LGPL2.1}'
+        }
+    }
+}
+
+dependencies {
+    // AndroidX core
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // Material Design 3
+    implementation 'com.google.android.material:material:1.11.0'
+
+    // RecyclerView
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+
+    // Activity / Fragment KTX
+    implementation 'androidx.activity:activity:1.8.2'
+
+    // Tests
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

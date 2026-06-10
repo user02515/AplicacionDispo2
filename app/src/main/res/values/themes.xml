@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MisTareas" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/colorTextOnPrimary</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/colorTextOnPrimary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@color/colorSurface</item>
+    </style>
+
+    <!-- Toolbar -->
+    <style name="Widget.MisTareas.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/colorPrimary</item>
+        <item name="titleTextColor">@color/colorTextOnPrimary</item>
+        <item name="subtitleTextColor">@color/colorTextOnPrimary</item>
+    </style>
+
+    <!-- FAB -->
+    <style name="Widget.MisTareas.FAB" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/colorFab</item>
+        <item name="tint">@color/colorFabIcon</item>
+        <item name="rippleColor">@color/colorRipple</item>
+    </style>
+
+    <!-- Card -->
+    <style name="Widget.MisTareas.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/colorCardBackground</item>
+    </style>
+
+    <!-- Button Primary -->
+    <style name="Widget.MisTareas.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorTextOnPrimary</item>
+        <item name="cornerRadius">@dimen/btn_corner_radius</item>
+        <item name="android:minHeight">@dimen/btn_height</item>
+    </style>
+
+    <!-- Button Outlined -->
+    <style name="Widget.MisTareas.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="cornerRadius">@dimen/btn_corner_radius</item>
+        <item name="android:minHeight">@dimen/btn_height</item>
+    </style>
+
+    <!-- Button Danger -->
+    <style name="Widget.MisTareas.Button.Danger" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorPriorityHigh</item>
+        <item name="android:textColor">@color/colorTextOnPrimary</item>
+        <item name="cornerRadius">@dimen/btn_corner_radius</item>
+        <item name="android:minHeight">@dimen/btn_height</item>
+    </style>
+
+    <!-- TextInputLayout -->
+    <style name="Widget.MisTareas.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/input_corner_radius</item>
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/colorPrimary</item>
+    </style>
+
+    <!-- Texto título de tarea tachado -->
+    <style name="TextAppearance.MisTareas.TaskTitle" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">@dimen/text_title_medium</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.MisTareas.TaskTitle.Done">
+        <item name="android:textColor">@color/colorTaskDoneAlpha</item>
+        <item name="android:textStyle">italic</item>
+    </style>
+
+</resources>
